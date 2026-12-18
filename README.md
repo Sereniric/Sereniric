@@ -2,6 +2,9 @@
 
 > *Somewhere beyond what is known, another question awaits.*
 
+<img width="100%" height="400" alt="15179376-uhd_1920_1440_60fps" src="https://github.com/user-attachments/assets/ef945ba6-3f12-41ea-85ff-d0c1806e1d35" />
+
+
 ---
 
 ## PROLOGUE — THE ARRIVAL
